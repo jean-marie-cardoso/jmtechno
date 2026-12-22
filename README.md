@@ -14,7 +14,7 @@ Les liens renvoient vers les pages GitHub existantes. La liaison Classe calme co
 
 ## Mettre à jour les liens
 
-Les trois chiffres reprennent le niveau et la séquence. Le chemin du labo reste lié à son activité. Les codes 39x, 49x et 59x sont réservés aux ateliers complémentaires.
+Les trois chiffres reprennent le niveau et la séquence. Le chemin du labo reprend les mêmes numéros, par exemple 318 pour 3/18/. Les codes 39x, 49x et 59x sont réservés aux ateliers complémentaires.
 
 Modifier `links.json` pour les activités, `shortcuts.json` pour Classe calme. Les destinations autorisées sont limitées au labo techno et aux deux versions de Classe calme.
 

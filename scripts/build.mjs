@@ -10,6 +10,7 @@ const links=source.map(item=>{
  if(!item||!/^b?[345]\d{2}$/.test(item.code)||codes.has(item.code)||typeof item.title!=='string'||!item.title.trim())throw Error('Code ou titre invalide');
  const regular=/^([345])\/(\d{2})\/$/.exec(item.path),bonus=/^bonus\/([345])-(\d{2})\/$/.exec(item.path);
  const label=/^([345])e · S(\d{2}) · /.exec(item.title);
+ if(regular && regular[1]+regular[2]!==item.code)throw Error('Adresse et code différents pour '+item.code);
  const expected=bonus?'b'+bonus[1]+bonus[2]:
   regular&&item.reserve===true&&/^[345]9[1-9]$/.test(item.code)&&item.code[0]===regular[1]?item.code:
   regular&&label&&label[1]===regular[1]?label[1]+label[2]:null;

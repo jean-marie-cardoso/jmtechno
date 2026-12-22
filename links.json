@@ -31,7 +31,7 @@
   },
   {
     "code": "311",
-    "path": "3/10/",
+    "path": "3/11/",
     "title": "3e · S11 · Une alerte fiable"
   },
   {
@@ -41,23 +41,23 @@
   },
   {
     "code": "315",
-    "path": "3/16/",
+    "path": "3/15/",
     "title": "3e · S15 · Une interface qui répond à l’utilisateur"
   },
   {
     "code": "318",
-    "path": "3/17/",
+    "path": "3/18/",
     "title": "3e · S18 · Comparer des structures par simulation"
   },
   {
     "code": "391",
-    "path": "3/11/",
+    "path": "3/91/",
     "title": "3e · Atelier complémentaire · Réparer un support sur mesure",
     "reserve": true
   },
   {
     "code": "392",
-    "path": "3/13/",
+    "path": "3/92/",
     "title": "3e · Atelier complémentaire · Un pupitre d’alerte accessible",
     "reserve": true
   },
@@ -98,49 +98,49 @@
   },
   {
     "code": "411",
-    "path": "4/13/",
+    "path": "4/11/",
     "title": "4e · S11 · Une lumière qui réagit"
   },
   {
     "code": "412",
-    "path": "4/14/",
+    "path": "4/12/",
     "title": "4e · S12 · Corriger un programme trop gourmand"
   },
   {
     "code": "413",
-    "path": "4/16/",
+    "path": "4/13/",
     "title": "4e · S13 · Un support gagne une nouvelle fonction"
   },
   {
     "code": "414",
-    "path": "4/17/",
+    "path": "4/14/",
     "title": "4e · S14 · La forme change la résistance"
   },
   {
     "code": "415",
-    "path": "4/19/",
+    "path": "4/15/",
     "title": "4e · S15 · Alimenter un capteur de jardin"
   },
   {
     "code": "416",
-    "path": "4/20/",
+    "path": "4/16/",
     "title": "4e · S16 · L’alerte voyage sur le réseau"
   },
   {
     "code": "491",
-    "path": "4/11/",
+    "path": "4/91/",
     "title": "4e · Atelier complémentaire · Un capteur rejoint le réseau",
     "reserve": true
   },
   {
     "code": "492",
-    "path": "4/22/",
+    "path": "4/92/",
     "title": "4e · Atelier complémentaire · Un casier signale un oubli",
     "reserve": true
   },
   {
     "code": "493",
-    "path": "4/23/",
+    "path": "4/93/",
     "title": "4e · Atelier complémentaire · Fabriquer vérifier améliorer",
     "reserve": true
   },
@@ -181,47 +181,47 @@
   },
   {
     "code": "511",
-    "path": "5/13/",
+    "path": "5/11/",
     "title": "5e · S11 · La lampe détecte la nuit"
   },
   {
     "code": "512",
-    "path": "5/14/",
+    "path": "5/12/",
     "title": "5e · S12 · Le bon réglage de la lampe"
   },
   {
     "code": "513",
-    "path": "5/16/",
+    "path": "5/13/",
     "title": "5e · S13 · Un support en panne"
   },
   {
     "code": "514",
-    "path": "5/17/",
+    "path": "5/14/",
     "title": "5e · S14 · Quel pont résiste le mieux"
   },
   {
     "code": "515",
-    "path": "5/19/",
+    "path": "5/15/",
     "title": "5e · S15 · Un support plus stable"
   },
   {
     "code": "516",
-    "path": "5/20/",
+    "path": "5/16/",
     "title": "5e · S16 · Le support passe les tests"
   },
   {
     "code": "517",
-    "path": "5/22/",
+    "path": "5/17/",
     "title": "5e · S17 · Une barrière miniature"
   },
   {
     "code": "518",
-    "path": "5/23/",
+    "path": "5/18/",
     "title": "5e · S18 · Mon programme de feu piéton"
   },
   {
     "code": "591",
-    "path": "5/11/",
+    "path": "5/91/",
     "title": "5e · Atelier complémentaire · Un message arrive au bon poste",
     "reserve": true
   },
