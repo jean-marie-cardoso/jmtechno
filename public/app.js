@@ -21,6 +21,8 @@
 
   function normalize(value) {
     const code = value.trim().toLowerCase().replace(/\s+/g, '');
+    const sequence = /^([345])s(\d{1,2})$/.exec(code);
+    if (sequence) return sequence[1]+sequence[2].padStart(2, "0");
     const match = /^(b?)([345])(?:e|\/)?(\d{1,2})\/?$/.exec(code);
     return match ? `${match[1]}${match[2]}${match[3].padStart(2, '0')}` : code;
   }

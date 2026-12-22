@@ -1,6 +1,57 @@
 [
-  {"code":"cc","title":"Classe calme","url":"https://jean-marie-cardoso.github.io/classe-calme/"},
-  {"code":"proj","title":"Classe calme — Projection","url":"https://jean-marie-cardoso.github.io/classe-calme/partage/"},
-  {"code":"calme","title":"Classe calme","url":"https://jean-marie-cardoso.github.io/classe-calme/"},
-  {"code":"projection","title":"Classe calme — Projection","url":"https://jean-marie-cardoso.github.io/classe-calme/partage/"}
+  {
+    "code": "cc",
+    "title": "Classe calme",
+    "url": "https://jean-marie-cardoso.github.io/classe-calme/"
+  },
+  {
+    "code": "proj",
+    "title": "Classe calme — Projection",
+    "url": "https://jean-marie-cardoso.github.io/classe-calme/partage/"
+  },
+  {
+    "code": "calme",
+    "title": "Classe calme",
+    "url": "https://jean-marie-cardoso.github.io/classe-calme/"
+  },
+  {
+    "code": "projection",
+    "title": "Classe calme — Projection",
+    "url": "https://jean-marie-cardoso.github.io/classe-calme/partage/"
+  },
+  {
+    "code": "317",
+    "title": "3S17 · Exposé en binôme - Préparation",
+    "url": "https://jean-marie-cardoso.github.io/labo-techno/exposes/3/#seance-1"
+  },
+  {
+    "code": "319",
+    "title": "3S19 · Projet objet 3D",
+    "url": "https://jean-marie-cardoso.github.io/labo-techno/projets/3/#seance-1"
+  },
+  {
+    "code": "320",
+    "title": "3S20 · Exposé en binôme - Passages",
+    "url": "https://jean-marie-cardoso.github.io/labo-techno/exposes/3/#seance-3"
+  },
+  {
+    "code": "417",
+    "title": "4S17 · Exposé en binôme",
+    "url": "https://jean-marie-cardoso.github.io/labo-techno/exposes/4/#seance-1"
+  },
+  {
+    "code": "418",
+    "title": "4S18 · Projet Pong à deux et réseau",
+    "url": "https://jean-marie-cardoso.github.io/labo-techno/projets/4/#seance-1"
+  },
+  {
+    "code": "519",
+    "title": "5S19 · Exposé en binôme",
+    "url": "https://jean-marie-cardoso.github.io/labo-techno/exposes/5/#seance-1"
+  },
+  {
+    "code": "520",
+    "title": "5S20 · Projet maison 3D et réseau",
+    "url": "https://jean-marie-cardoso.github.io/labo-techno/projets/5/#seance-1"
+  }
 ]
